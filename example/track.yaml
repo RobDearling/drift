@@ -1,0 +1,8 @@
+track: dotnet-inventory
+annotation: example.com/dotnet-target-frameworks
+repositories:
+  - name: synthetic/widgets
+    path: repo
+    components:
+      - ref: component:default/widgets
+        project: Widgets.csproj
